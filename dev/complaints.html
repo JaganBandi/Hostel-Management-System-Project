@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Complaints | CampusStay</title>
+
+    <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body>
+
+<button class="back-btn" onclick="history.back()">← Back</button>
+
+<header>
+
+    <h1>CampusStay</h1>
+
+    <p class="tagline">Student Hostel Management System</p>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="students.html">Students</a>
+
+        <a href="rooms.html">Rooms</a>
+
+        <a href="fees.html">Fees</a>
+
+        <a href="complaints.html">Complaints</a>
+
+        <a href="login.html">Login</a>
+
+    </nav>
+
+</header>
+
+<section class="complaints">
+
+    <h2>Complaint Management</h2>
+
+    <div class="complaint-summary">
+
+        <div class="summary-card total-card">
+
+            <h3>Total Complaints</h3>
+
+            <p>20</p>
+
+        </div>
+
+        <div class="summary-card progress-card">
+
+            <h3>In Progress</h3>
+
+            <p>6</p>
+
+        </div>
+
+        <div class="summary-card solved-card">
+
+            <h3>Resolved</h3>
+
+            <p>14</p>
+
+        </div>
+
+    </div>
+
+    <table>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Student</th>
+            <th>Room</th>
+            <th>Complaint</th>
+            <th>Priority</th>
+            <th>Status</th>
+
+        </tr>
+
+        <tr>
+
+            <td>101</td>
+
+            <td>Rahul Kumar</td>
+
+            <td>A-101</td>
+
+            <td>Fan Not Working</td>
+
+            <td><span class="high">High</span></td>
+
+            <td><span class="progress">In Progress</span></td>
+
+        </tr>
+
+        <tr>
+
+            <td>102</td>
+
+            <td>Priya Sharma</td>
+
+            <td>A-102</td>
+
+            <td>Water Leakage</td>
+
+            <td><span class="medium">Medium</span></td>
+
+            <td><span class="resolved">Resolved</span></td>
+
+        </tr>
+
+        <tr>
+
+            <td>103</td>
+
+            <td>Amit Reddy</td>
+
+            <td>B-201</td>
+
+            <td>Wi-Fi Issue</td>
+
+            <td><span class="low">Low</span></td>
+
+            <td><span class="resolved">Resolved</span></td>
+
+        </tr>
+
+        <tr>
+
+            <td>104</td>
+
+            <td>Sneha Patel</td>
+
+            <td>B-202</td>
+
+            <td>Light Not Working</td>
+
+            <td><span class="high">High</span></td>
+
+            <td><span class="progress">In Progress</span></td>
+
+        </tr>
+
+    </table>
+
+    <div class="complaint-form">
+
+        <h2>Submit Complaint</h2>
+
+        <input type="text" placeholder="Student Name">
+
+        <input type="text" placeholder="Room Number">
+
+        <select>
+
+            <option>Select Complaint Type</option>
+
+            <option>Electricity</option>
+
+            <option>Water</option>
+
+            <option>Internet</option>
+
+            <option>Furniture</option>
+
+            <option>Cleaning</option>
+
+            <option>Other</option>
+
+        </select>
+
+        <textarea rows="5" placeholder="Describe your complaint..."></textarea>
+
+        <button>Submit Complaint</button>
+
+    </div>
+
+</section>
+
+</body>
+
+</html>
