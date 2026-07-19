@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fee Details | CampusStay</title>
+
+    <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body>
+
+<a href="students-services.html" class="back-btn">← Back</a>
+
+<header>
+
+<h1>CampusStay</h1>
+
+<p class="tagline">
+
+Student Hostel Management System
+
+</p>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="students-services.html">Student Services</a>
+
+<a href="rooms.html">Rooms</a>
+
+<a href="fees.html">Fees</a>
+
+<a href="complaints.html">Complaints</a>
+
+<a href="login.html">Login</a>
+
+</nav>
+
+</header>
+
+<section class="fee-details-section">
+
+<h2>Fee Details</h2>
+
+<p class="service-text">
+
+Search the student to view hostel fee information.
+
+</p>
+
+<div class="search-box">
+
+<input
+type="text"
+id="studentSearch"
+placeholder="Enter Student ID">
+
+<button id="searchFee">
+
+Search
+
+</button>
+
+</div>
+
+<div class="fee-card">
+
+<table>
+
+<tr>
+
+<th>Student ID</th>
+
+<td id="studentId">__________</td>
+
+</tr>
+
+<tr>
+
+<th>Student Name</th>
+
+<td id="studentName">__________</td>
+
+</tr>
+
+<tr>
+
+<th>Room Number</th>
+
+<td id="roomNumber">__________</td>
+
+</tr>
+
+<tr>
+
+<th>Room Type</th>
+
+<td id="roomType">__________</td>
+
+</tr>
+
+<tr>
+
+<th>Total Fee</th>
+
+<td id="totalFee">₹ __________</td>
+
+</tr>
+
+<tr>
+
+<th>Amount Paid</th>
+
+<td id="paidFee">₹ __________</td>
+
+</tr>
+
+<tr>
+
+<th>Pending Amount</th>
+
+<td id="pendingFee">₹ __________</td>
+
+</tr>
+
+<tr>
+
+<th>Due Date</th>
+
+<td id="dueDate">__________</td>
+
+</tr>
+
+<tr>
+
+<th>Payment Status</th>
+
+<td id="status">__________</td>
+
+</tr>
+
+</table>
+
+</div>
+
+<hr>
+
+<h3 style="text-align:center;">Select Payment Method</h3>
+
+<div class="payment-method">
+
+<label>
+
+<input
+type="radio"
+name="payment"
+value="UPI">
+
+UPI
+
+</label>
+
+<label>
+
+<input
+type="radio"
+name="payment"
+value="Card">
+
+Debit / Credit Card
+
+</label>
+
+<label>
+
+<input
+type="radio"
+name="payment"
+value="Bank">
+
+Net Banking
+
+</label>
+
+</div>
+
+<div class="payment-details">
+
+<input
+type="text"
+id="upiId"
+placeholder="Enter UPI ID">
+
+<input
+type="text"
+id="cardNumber"
+placeholder="Card Number">
+
+<div class="card-row">
+
+<input
+type="text"
+placeholder="MM/YY">
+
+<input
+type="password"
+placeholder="CVV">
+
+</div>
+
+<select id="bank">
+
+<option>Select Bank</option>
+
+<option>State Bank of India</option>
+
+<option>HDFC Bank</option>
+
+<option>ICICI Bank</option>
+
+<option>Axis Bank</option>
+
+<option>Canara Bank</option>
+
+<option>Punjab National Bank</option>
+
+<option>Union Bank</option>
+
+<option>Bank of Baroda</option>
+
+</select>
+
+</div>
+
+<div class="button-group">
+
+<button id="payNow">
+
+💳 Pay Now
+
+</button>
+
+<button type="reset">
+
+Cancel
+
+</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 CampusStay | Student Hostel Management System
+
+</p>
+
+</footer>
+
+<script src="js/fee-details.js"></script>
+
+</body>
+
+</html>

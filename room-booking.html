@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Room Booking | CampusStay</title>
+
+    <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body>
+
+<a href="students-services.html" class="back-btn">← Back</a>
+
+<header>
+
+<h1>CampusStay</h1>
+
+<p class="tagline">
+
+Student Hostel Management System
+
+</p>
+
+<nav>
+
+<a href="index.html">Home</a>
+
+<a href="students-services.html">Student Services</a>
+
+<a href="rooms.html">Rooms</a>
+
+<a href="fees.html">Fees</a>
+
+<a href="complaints.html">Complaints</a>
+
+<a href="login.html">Login</a>
+
+</nav>
+
+</header>
+
+<section class="booking-section">
+
+<h2>Room Booking</h2>
+
+<p class="service-text">
+
+Search the student and book an available hostel room.
+
+</p>
+
+<div class="search-box">
+
+<input
+type="text"
+id="studentId"
+placeholder="Enter Student ID">
+
+<button id="searchStudent">
+
+Search
+
+</button>
+
+</div>
+
+<form class="booking-form">
+
+<h3>Student Information</h3>
+
+<input type="text" placeholder="Student Name" readonly>
+
+<input type="text" placeholder="Course" readonly>
+
+<input type="text" placeholder="Year" readonly>
+
+<hr>
+
+<h3>Select Room</h3>
+
+<select required>
+
+<option value="">Room Type</option>
+
+<option>Single Sharing</option>
+
+<option>Two Sharing</option>
+
+<option>Three Sharing</option>
+
+<option>Four Sharing</option>
+
+</select>
+
+<select required>
+
+<option value="">Available Room</option>
+
+<option>A-101</option>
+
+<option>A-102</option>
+
+<option>B-201</option>
+
+<option>B-202</option>
+
+<option>C-301</option>
+
+<option>C-302</option>
+
+</select>
+
+<input type="date">
+
+<div class="button-group">
+
+<button type="submit">
+
+Book Room
+
+</button>
+
+<button type="reset">
+
+Reset
+
+</button>
+
+</div>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 CampusStay | Student Hostel Management System
+
+</p>
+
+</footer>
+
+<script src="js/room-booking.js"></script>
+
+</body>
+
+</html>
