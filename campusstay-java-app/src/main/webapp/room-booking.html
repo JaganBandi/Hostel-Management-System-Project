@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Room Booking | CampusStay</title>
+
+    <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body>
+
+<a href="students-services.html" class="back-btn">← Back</a>
+
+<header>
+
+    <h1>CampusStay</h1>
+
+    <p class="tagline">
+        Student Hostel Management System
+    </p>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="students-services.html">Student Services</a>
+
+        <a href="rooms.html">Rooms</a>
+
+        <a href="fees.html">Fees</a>
+
+        <a href="complaints.html">Complaints</a>
+
+        <a href="logout">Logout</a>
+
+    </nav>
+
+</header>
+
+<section class="room-booking-section">
+
+    <h2>Room Booking</h2>
+
+    <p class="room-booking-subtitle">
+        Select an available room and submit your booking request.
+    </p>
+
+    <div class="booking-box">
+
+        <form action="room-booking" method="post">
+
+            <h3>Available Rooms</h3>
+
+            <label>Select Room</label>
+
+            <select name="roomId" required>
+
+                <option value="">Choose Available Room</option>
+
+                <option value="1">A-101 | Single Sharing | 1 Bed Available</option>
+
+                <option value="2">A-102 | Single Sharing | 1 Bed Available</option>
+
+                <option value="3">B-201 | Two Sharing | 2 Beds Available</option>
+
+                <option value="4">B-202 | Two Sharing | 2 Beds Available</option>
+
+                <option value="5">C-301 | Three Sharing | 3 Beds Available</option>
+
+                <option value="6">C-302 | Three Sharing | 3 Beds Available</option>
+
+            </select>
+
+            <div class="booking-note">
+
+                <p>
+                    After booking, admin can check your booking in the Room Bookings section.
+                </p>
+
+                <p>
+                    One student can have only one active room booking.
+                </p>
+
+            </div>
+
+            <div class="register-buttons">
+
+                <button type="submit">Book Room</button>
+
+                <button type="reset">Reset</button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>© 2026 CampusStay | Student Hostel Management System</p>
+
+</footer>
+
+</body>
+
+</html>

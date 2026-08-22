@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusStay Login</title>
+
+    <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body class="login-body">
+
+<button class="back-btn" onclick="history.back()">← Back</button>
+
+<div class="login-container">
+
+    <div class="login-left">
+
+        <h1>CampusStay</h1>
+
+        <h2>Student Hostel Management System</h2>
+
+        <p>
+            Welcome back!
+            Manage your hostel services, room details, fee status,
+            complaints and leave requests securely.
+        </p>
+
+    </div>
+
+    <div class="login-right">
+
+        <div class="login-box">
+
+            <h2>Login</h2>
+
+            <p>Please login to continue</p>
+
+            <form class="login-form" action="login" method="post">
+
+                <input
+                    type="text"
+                    name="username"
+                    id="username"
+                    placeholder="Username"
+                    required>
+
+                <input
+                    type="password"
+                    name="password"
+                    id="password"
+                    placeholder="Password"
+                    required>
+
+                <div class="login-options">
+
+                    <label>
+                        <input type="checkbox">
+                        Remember Me
+                    </label>
+
+                    <p class="login-link-text">
+                       <a href="forgot-password.html">Forgot Password?</a>
+                    </p>
+
+                </div>
+
+                <button type="submit">Login</button>
+
+            </form>
+
+            <p style="margin-top: 12px; text-align: center;">
+                <a href="admin-login.html">
+                    Admin Login
+                </a>
+            </p>
+
+            <p class="login-footer">
+                © 2026 CampusStay
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

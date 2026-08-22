@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusStay</title>
+
+    <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>CampusStay</h1>
+
+    <p class="tagline">
+        Student Hostel Management System
+    </p>
+
+    <nav>
+
+        <div class="nav-left">
+
+            <a href="index.html">Home</a>
+
+            <a href="students-services.html">Students Services</a>
+
+            <a href="rooms.html">Rooms</a>
+
+            <a href="fees.html">Fee Structure</a>
+
+            <a href="complaints.html">Complaints</a>
+
+            <a href="login.html">Login</a>
+
+        </div>
+
+        <div class="nav-right">
+
+            <a href="register.html" class="register-btn">Register</a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<!-- Update Popup -->
+
+<div class="update-popup" id="updatePopup">
+
+    <button class="popup-close" onclick="closeUpdatePopup()">
+        ×
+    </button>
+
+    <h3>🚀 New Update</h3>
+
+    <p>
+        Room Booking, My Complaints, My Leave Letters and Emergency Call options are now available.
+    </p>
+
+</div>
+
+<!-- Hero Slider Section -->
+
+<section class="hero hero-slider">
+
+    <div class="slide active-slide">
+
+        <img src="images/hostel-banner.png" alt="CampusStay Hostel Banner">
+
+        <div class="hero-content">
+
+            <h2>Welcome to CampusStay</h2>
+
+            <p>
+                CampusStay is a modern hostel management system designed to manage students,
+                hostel rooms, fee payments and complaints in a simple and efficient way.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="slide">
+
+        <img src="images/room1.jpg" alt="Single Sharing Room">
+
+        <div class="hero-content">
+
+            <h2>Single Sharing Rooms</h2>
+
+            <p>
+                Comfortable rooms for students who prefer privacy and peaceful study.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="slide">
+
+        <img src="images/room3.png" alt="Shared Hostel Room">
+
+        <div class="hero-content">
+
+            <h2>Shared Hostel Rooms</h2>
+
+            <p>
+                Students can check room availability and book hostel rooms online.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="slide">
+
+        <img src="images/room5.png" alt="Student Services">
+
+        <div class="hero-content">
+
+            <h2>Student Services Online</h2>
+
+            <p>
+                Check fees, mess menu, notices, complaints, leave letters and emergency contacts in one place.
+            </p>
+
+        </div>
+
+    </div>
+
+    <button class="slider-btn prev-btn" onclick="changeSlide(-1)">
+        ❮
+    </button>
+
+    <button class="slider-btn next-btn" onclick="changeSlide(1)">
+        ❯
+    </button>
+
+</section>
+
+<!-- Contact Section -->
+
+<section class="contact">
+
+    <h2>Contact Us</h2>
+
+    <div class="contact-container">
+
+        <div class="contact-box">
+
+            <h3>📍 Address</h3>
+
+            <p>
+                CampusStay Students Hostel<br>
+                Near Sri Venkateswara Degree College<br>
+                Anantapur, Andhra Pradesh - 515001<br>
+                India
+            </p>
+
+        </div>
+
+        <div class="contact-box">
+
+            <h3>📞 Phone</h3>
+
+            <p>+91 98765 43210</p>
+
+            <p>+91 91234 56789</p>
+
+        </div>
+
+        <div class="contact-box">
+
+            <h3>📧 Email</h3>
+
+            <p>infocampusstay@gmail.com</p>
+
+            <p>support@campusstay.com</p>
+
+        </div>
+
+        <div class="contact-box">
+
+            <h3>🕒 Working Hours</h3>
+
+            <p>Monday - Saturday</p>
+
+            <p>9:00 AM - 6:00 PM</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <p>
+        © 2026 CampusStay | Student Hostel Management System
+    </p>
+
+</footer>
+
+<button class="top-btn" onclick="goToTop()">
+    ↑ Top
+</button>
+
+<script src="js/index.js"></script>
+
+</body>
+
+</html>

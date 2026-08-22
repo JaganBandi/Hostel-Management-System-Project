@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fees | CampusStay</title>
+
+    <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body>
+    <a href="rooms.html" class="back-btn">← Back</a>
+
+<header>
+
+    <h1>CampusStay</h1>
+
+    <p class="tagline">Student Hostel Management System</p>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="students.html">Students</a>
+
+        <a href="rooms.html">Rooms</a>
+
+        <a href="fees.html">Fees</a>
+
+        <a href="complaints.html">Complaints</a>
+
+        <a href="login.html">Login</a>
+
+    </nav>
+
+</header>
+
+<section class="fees">
+
+    <h2>Hostel Fee Management</h2>
+
+    <!-- Summary Cards -->
+
+    <div class="fee-summary">
+
+        <div class="summary-card total">
+
+            <h3>Total Fees</h3>
+
+            <p>₹2,00,000</p>
+
+        </div>
+
+        <div class="summary-card paid">
+
+            <h3>Collected</h3>
+
+            <p>₹1,75,000</p>
+
+        </div>
+
+        <div class="summary-card pending">
+
+            <h3>Pending</h3>
+
+            <p>₹25,000</p>
+
+        </div>
+
+    </div>
+
+    <!-- Fee Details -->
+
+    <table>
+
+        <tr>
+
+            <th>ID</th>
+            <th>Student Name</th>
+            <th>Room</th>
+            <th>Total Fee</th>
+            <th>Paid</th>
+            <th>Due</th>
+            <th>Status</th>
+
+        </tr>
+
+        <tr>
+
+            <td>101</td>
+
+            <td>Rahul Kumar</td>
+
+            <td>A-101</td>
+
+            <td>₹50,000</td>
+
+            <td>₹50,000</td>
+
+            <td>₹0</td>
+
+            <td><span class="paid-status">Paid</span></td>
+
+        </tr>
+
+        <tr>
+
+            <td>102</td>
+
+            <td>Priya Sharma</td>
+
+            <td>A-102</td>
+
+            <td>₹50,000</td>
+
+            <td>₹30,000</td>
+
+            <td>₹20,000</td>
+
+            <td><span class="pending-status">Pending</span></td>
+
+        </tr>
+
+        <tr>
+
+            <td>103</td>
+
+            <td>Amit Reddy</td>
+
+            <td>B-201</td>
+
+            <td>₹50,000</td>
+
+            <td>₹45,000</td>
+
+            <td>₹5,000</td>
+
+            <td><span class="pending-status">Pending</span></td>
+
+        </tr>
+
+        <tr>
+
+            <td>104</td>
+
+            <td>Sneha Patel</td>
+
+            <td>B-202</td>
+
+            <td>₹50,000</td>
+
+            <td>₹50,000</td>
+
+            <td>₹0</td>
+
+            <td><span class="paid-status">Paid</span></td>
+
+        </tr>
+
+    </table>
+
+    <!-- Fee Calculator -->
+
+    <div class="calculator">
+
+        <h2>Fee Calculator</h2>
+
+        <label>Total Fee</label>
+
+        <input type="number" id="totalFee" placeholder="Enter Total Fee">
+
+        <label>Amount Paid</label>
+
+        <input type="number" id="amountPaid" placeholder="Enter Paid Amount">
+
+        <button>Calculate Due Amount</button>
+
+        <input type="text" id="dueAmount" placeholder="Due Amount" readonly>
+
+    </div>
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fee Structure | CampusStay</title>
+
+    <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body>
+
+    <a href="index.html" class="back-btn">← Back</a>
+
+    <header>
+
+        <h1>CampusStay</h1>
+
+        <p class="tagline">Student Hostel Management System</p>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="students-services.html">Students Services</a>
+
+            <a href="rooms.html">Rooms</a>
+
+            <a href="fees.html">Fee Structure</a>
+
+            <a href="complaints.html">Complaints</a>
+
+            <a href="login.html">Login</a>
+
+        </nav>
+
+    </header>
+
+    <section class="fees-section">
+
+        <h2>Hostel Fee Structure</h2>
+
+        <p class="fees-subtitle">
+            Choose the accommodation plan that best fits your needs.
+        </p>
+
+        <div class="fee-container">
+
+            <!-- Single Sharing -->
+
+            <div class="fee-card">
+
+                <h3>🛏 Single Sharing</h3>
+
+                <ul>
+
+                    <li>Day : <strong>₹500</strong></li>
+
+                    <li>Week : <strong>₹3,000</strong></li>
+
+                    <li>Month : <strong>₹12,000</strong></li>
+
+                </ul>
+
+                <hr>
+
+                <h4>Facilities</h4>
+
+                <p>✔ AC Room</p>
+
+                <p>✔ Attached Bathroom</p>
+
+                <p>✔ High-Speed Wi-Fi</p>
+
+                <p>✔ Study Table</p>
+
+                <p>✔ Daily Housekeeping</p>
+
+                <button class="select-btn"
+                    onclick="selectPlan('Single Sharing','₹12,000')">
+
+                    Select Plan
+
+                </button>
+
+            </div>
+
+            <!-- Two Sharing -->
+
+            <div class="fee-card">
+
+                <h3>🛏 Two Sharing</h3>
+
+                <ul>
+
+                    <li>Day : <strong>₹400</strong></li>
+
+                    <li>Week : <strong>₹2,500</strong></li>
+
+                    <li>Month : <strong>₹10,000</strong></li>
+
+                </ul>
+
+                <hr>
+
+                <h4>Facilities</h4>
+
+                <p>✔ Attached Bathroom</p>
+
+                <p>✔ Wi-Fi</p>
+
+                <p>✔ Two Study Tables</p>
+
+                <p>✔ Laundry Service</p>
+
+                <p>✔ Drinking Water</p>
+
+                <button class="select-btn"
+                    onclick="selectPlan('Two Sharing','₹10,000')">
+
+                    Select Plan
+
+                </button>
+
+            </div>
+
+            <!-- Three Sharing -->
+
+            <div class="fee-card">
+
+                <h3>🛏 Three Sharing</h3>
+
+                <ul>
+
+                    <li>Day : <strong>₹300</strong></li>
+
+                    <li>Week : <strong>₹2,000</strong></li>
+
+                    <li>Month : <strong>₹8,000</strong></li>
+
+                </ul>
+
+                <hr>
+
+                <h4>Facilities</h4>
+
+                <p>✔ Wi-Fi</p>
+
+                <p>✔ Study Tables</p>
+
+                <p>✔ Lockers</p>
+
+                <p>✔ Housekeeping</p>
+
+                <p>✔ RO Water</p>
+
+                <button class="select-btn"
+                    onclick="selectPlan('Three Sharing','₹8,000')">
+
+                    Select Plan
+
+                </button>
+
+            </div>
+
+            <!-- Four Sharing -->
+
+            <div class="fee-card">
+
+                <h3>🛏 Four Sharing</h3>
+
+                <ul>
+
+                    <li>Day : <strong>₹250</strong></li>
+
+                    <li>Week : <strong>₹1,800</strong></li>
+
+                    <li>Month : <strong>₹7,000</strong></li>
+
+                </ul>
+
+                <hr>
+
+                <h4>Facilities</h4>
+
+                <p>✔ Spacious Room</p>
+
+                <p>✔ Wi-Fi</p>
+
+                <p>✔ Common Study Area</p>
+
+                <p>✔ Daily Cleaning</p>
+
+                <p>✔ 24×7 Security</p>
+
+                <button class="select-btn"
+                    onclick="selectPlan('Four Sharing','₹7,000')">
+
+                    Select Plan
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="js/fees.js"></script>
+
+</body>
+
+</html>

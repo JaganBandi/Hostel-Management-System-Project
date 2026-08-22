@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login | CampusStay</title>
+
+    <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body class="login-body">
+
+<button class="back-btn" onclick="history.back()">← Back</button>
+
+<div class="login-container">
+
+    <div class="login-left">
+
+        <h1>CampusStay</h1>
+
+        <h2>Admin Panel</h2>
+
+        <p>
+            Manage students, rooms, bookings, fees, complaints,
+            leave requests, notices, mess menu and emergency contacts.
+        </p>
+
+    </div>
+
+    <div class="login-right">
+
+        <div class="login-box">
+
+            <h2>Admin Login</h2>
+
+            <p>Please login to continue to admin dashboard</p>
+
+            <form class="login-form" action="login" method="post">
+
+                <input
+                    type="text"
+                    name="username"
+                    id="username"
+                    placeholder="Admin Username"
+                    required>
+
+                <input
+                    type="password"
+                    name="password"
+                    id="password"
+                    placeholder="Admin Password"
+                    required>
+
+                <button type="submit">Login</button>
+
+            </form>
+
+            <p style="margin-top: 12px; text-align: center;">
+                <a href="login.html">
+                    Student Login
+                </a>
+            </p>
+
+            <p class="login-footer">
+                © 2026 CampusStay
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
