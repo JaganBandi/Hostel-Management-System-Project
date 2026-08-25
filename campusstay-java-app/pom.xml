@@ -72,13 +72,13 @@
          <distributionManagement>
 
     <repository>
-        <id>nexus-releases</id>
+        <id>campusstay-releases</id>
         <name>Nexus Release Repository</name>
         <url>http://192.168.83.134:8081/repository/campusstay-releases/</url>
     </repository>
 
     <snapshotRepository>
-        <id>nexus-snapshots</id>
+        <id>campusstay-snapshots</id>
         <name>Nexus Snapshot Repository</name>
         <url>http://192.168.83.134:8081/repository/campusstay-snapshots/</url>
     </snapshotRepository>
