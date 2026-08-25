@@ -6,7 +6,7 @@ import java.sql.DriverManager;
 public class DBConnection {
 
     private static final String URL =
-            "jdbc:mysql://192.168.106.131:3306/campusstay";
+            "jdbc:mysql://campusstay-mysql:3306/campusstay";
 
     private static final String USERNAME = "campususer";
 
